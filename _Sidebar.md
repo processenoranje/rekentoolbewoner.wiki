@@ -1,7 +1,7 @@
 ## Rekentool Bewoner
 
 - [[Home]]
-- [[Getting-Started]]
+- [[Getting‐Started]]
 - [[Architecture]]
 
 ---
