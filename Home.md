@@ -9,24 +9,6 @@ Welkom! Deze wiki is de **technische kennisbank** voor de Rekentool Bewoner.
 
 ---
 
-## Snel starten per doelgroep
-
-### Admin / Beheer
-- Start: [Admin-Guide](./Admin-Guide.md)
-- Problemen? [Runbooks](./Runbooks.md)
-
-###  Developers / Technisch beheer
-- Start: [Getting Started](./Getting-Started.md)
-- Ontwerpkeuzes: [Architecture](./Architecture.md)
-- Veilig wijzigen: [Change Safely](./Change-Safely.md)
-
-### Management
-- Overzicht: [Getting Started](./Getting‐Started.md#samenvatting-1-pager)
-- Risico’s: [Security & Risks](./Security-and-Risks.md)
-- Continuity: [Continuity](./Continuity.md)
-
----
-
 ## Issues: bugs, vragen en verbeteringen
  **Maak een GitHub Issue** als je:
 - een bug ziet,
@@ -41,16 +23,4 @@ Welkom! Deze wiki is de **technische kennisbank** voor de Rekentool Bewoner.
 
 > Security-gevoelig? Zet geen secrets in issues.
 
----
 
-## Pagina’s
-
-1. [Getting-Started](./Getting‐Started.md)
-2. [Architecture](./Architecture.md)
-3. [Admin-Guide](./Admin-Guide.md)
-4. [Runbooks](./Runbooks.md)
-5. [Deploy-and-Config](./Deploy-and-Config.md)
-6. [Security-and-Risks](./Security-and-Risks.md)
-7. [Change-Safely](./Change-Safely.md)
-8. [Continuity](./Continuity.md)
-9. [Appendix](./Appendix.md)
