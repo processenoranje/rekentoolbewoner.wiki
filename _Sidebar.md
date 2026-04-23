@@ -1,4 +1,4 @@
-## Rekentool Bewoner
+## Getting started
 
 - [[Home]]
 - [[Getting‐Started]]
@@ -26,4 +26,16 @@
 
 - [[Security‐and‐Risks]]
 - [[Continuity]]
+
+---
+
+## In depth
+
+- [[Technische‐Documentatie]]
+- [[Frontend‐Documentation]]
+- [[Setup‐Data‐Management]]
+- [[Data‐Management‐Summary]]
+- [[Data‐Management]]
+- [[Developer‐Reference]]
+- [[Troubleshooting]]
 
