@@ -17,7 +17,7 @@
 ## Developers
 
 - [[Architecture]]
-- [[Change-Safely]]
+- [[Change‐Safely]]
 - [[Appendix]]
 
 ---
