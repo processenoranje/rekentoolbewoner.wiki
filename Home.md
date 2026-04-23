@@ -21,7 +21,7 @@ Welkom! Deze wiki is de **technische kennisbank** voor de Rekentool Bewoner.
 - Veilig wijzigen: [Change Safely](./Change-Safely.md)
 
 ### Management
-- Overzicht: [Getting Started](./Getting-Started.md#samenvatting-1-pager)
+- Overzicht: [Getting Started](./Getting‐Started.md#samenvatting-1-pager)
 - Risico’s: [Security & Risks](./Security-and-Risks.md)
 - Continuity: [Continuity](./Continuity.md)
 
@@ -45,7 +45,7 @@ Welkom! Deze wiki is de **technische kennisbank** voor de Rekentool Bewoner.
 
 ## Pagina’s
 
-1. [Getting-Started](./Getting-Started.md)
+1. [Getting-Started](./Getting‐Started.md)
 2. [Architecture](./Architecture.md)
 3. [Admin-Guide](./Admin-Guide.md)
 4. [Runbooks](./Runbooks.md)
