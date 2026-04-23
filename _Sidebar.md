@@ -10,7 +10,7 @@
 
 - [[Admin‐Guide]]
 - [[Runbooks]]
-- [[Deploy-and-Config]]
+- [[Deploy‐and‐Config]]
 
 ---
 
