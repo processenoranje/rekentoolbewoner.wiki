@@ -24,7 +24,6 @@
 
 ## Governance & Continuity
 
-- [[Security-and-Risks]]
+- [[Security‐and‐Risks]]
 - [[Continuity]]
 
-``
