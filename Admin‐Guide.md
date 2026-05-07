@@ -28,7 +28,7 @@ In de praktijk: **admin**.
 ### Stappen
 1. Open `/admin/content.php`
 2. Kies/vul `section_key`
-3. Plak/typ de HTML
+3. Plak/typ de HTML (niet bekend met HTML? Wijzig dan alleen de tekst tussen >< of links tussen '' of "")
 4. Opslaan → preview controleren
 5. Ververs `/rekentoolbewoner.html`
 
